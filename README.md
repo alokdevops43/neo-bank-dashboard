@@ -88,21 +88,6 @@ https://alokdevops43.github.io/neo-bank-dashboard/
 
 ---
 
-## 📷 Screenshots
-
-### Dashboard
-
-(Add Screenshot)
-
-### Dark Mode
-
-(Add Screenshot)
-
-### Mobile View
-
-(Add Screenshot)
-
----
 
 ## 🤝 Contributing
 
@@ -124,9 +109,9 @@ If you like this project, consider giving it a ⭐ on GitHub.
 
 ## 👨‍💻 Author
 
-**Sahil Choudhary**
+**ALOK Choudhary**
 
-GitHub: https://github.com/YOUR_USERNAME
+
 
 ---
 
