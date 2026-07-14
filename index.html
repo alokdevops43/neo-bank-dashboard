@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoBank Dashboard</title>
+
+    <!-- Icons -->
+    <link
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- ================= Sidebar ================= -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <i class="fa-solid fa-building-columns"></i>
+            <span>NeoBank</span>
+        </div>
+
+        <ul class="menu">
+
+            <li class="active">
+                <a href="#">
+                    <i class="fa-solid fa-house"></i>
+                    Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    <i class="fa-solid fa-wallet"></i>
+                    Accounts
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    <i class="fa-solid fa-money-bill-transfer"></i>
+                    Transfers
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    <i class="fa-solid fa-chart-line"></i>
+                    Analytics
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    <i class="fa-solid fa-credit-card"></i>
+                    Cards
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    <i class="fa-solid fa-file-invoice-dollar"></i>
+                    Bills
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    <i class="fa-solid fa-gear"></i>
+                    Settings
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- ================= Main ================= -->
+
+    <main class="main-content">
+
+        <!-- Header -->
+
+        <header class="header">
+
+            <div class="header-left">
+
+                <h1>Dashboard</h1>
+
+                <p>
+                    Welcome back,
+                    <strong>Sahil</strong>
+                </p>
+
+            </div>
+
+            <div class="header-right">
+
+                <div class="search-box">
+
+                    <i class="fa-solid fa-search"></i>
+
+                    <input
+                        type="text"
+                        placeholder="Search transaction..."
+                    >
+
+                </div>
+
+                <button id="themeBtn">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <button class="notification">
+                    <i class="fa-solid fa-bell"></i>
+                    <span class="dot"></span>
+                </button>
+
+                <div class="profile">
+
+                    <img
+                        src="https://i.pravatar.cc/150?img=12"
+                        alt="profile"
+                    >
+
+                    <div>
+
+                        <h4>Sahil</h4>
+                        <p>Premium</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- Balance Cards -->
+
+        <section class="cards">
+
+            <div class="card balance-card">
+
+                <div class="top">
+
+                    <h3>Total Balance</h3>
+
+                    <i class="fa-solid fa-wallet"></i>
+
+                </div>
+
+                <h2 id="balance">
+                    ₹0
+                </h2>
+
+                <p>
+                    +12.5% this month
+                </p>
+
+            </div>
+
+            <div class="card income-card">
+
+                <div class="top">
+
+                    <h3>Income</h3>
+
+                    <i class="fa-solid fa-arrow-trend-up"></i>
+
+                </div>
+
+                <h2 id="income">
+                    ₹0
+                </h2>
+
+                <p>
+                    Monthly income
+                </p>
+
+            </div>
+
+            <div class="card expense-card">
+
+                <div class="top">
+
+                    <h3>Expenses</h3>
+
+                    <i class="fa-solid fa-arrow-trend-down"></i>
+
+                </div>
+
+                <h2 id="expense">
+                    ₹0
+                </h2>
+
+                <p>
+                    Monthly spending
+                </p>
+
+            </div>
+
+            <div class="card savings-card">
+
+                <div class="top">
+
+                    <h3>Savings</h3>
+
+                    <i class="fa-solid fa-piggy-bank"></i>
+
+                </div>
+
+                <h2 id="saving">
+                    ₹0
+                </h2>
+
+                <p>
+                    Total savings
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Charts -->
+
+        <section class="analytics">
+
+            <div class="chart-box large">
+
+                <div class="title">
+
+                    <h3>Monthly Overview</h3>
+
+                    <button>
+                        View Report
+                    </button>
+
+                </div>
+
+                <canvas id="overviewChart"></canvas>
+
+            </div>
+
+            <div class="chart-box">
+
+                <div class="title">
+
+                    <h3>Expense Split</h3>
+
+                </div>
+
+                <canvas id="expenseChart"></canvas>
+
+            </div>
+
+        </section>
+
+        <!-- Credit Cards -->
+
+        <section class="bank-cards">
+
+            <div class="credit-card card1">
+
+                <h3>NeoBank Platinum</h3>
+
+                <div class="chip"></div>
+
+                <h2>
+                    **** **** **** 4829
+                </h2>
+
+                <div class="bottom">
+
+                    <span>Sahil</span>
+
+                    <span>09/30</span>
+
+                </div>
+
+            </div>
+
+            <div class="credit-card card2">
+
+                <h3>NeoBank Black</h3>
+
+                <div class="chip"></div>
+
+                <h2>
+                    **** **** **** 1156
+                </h2>
+
+                <div class="bottom">
+
+                    <span>Sahil</span>
+
+                    <span>05/31</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Quick Actions -->
+
+        <section class="actions">
+
+            <button>
+                <i class="fa-solid fa-paper-plane"></i>
+                Send Money
+            </button>
+
+            <button>
+                <i class="fa-solid fa-download"></i>
+                Receive
+            </button>
+
+            <button>
+                <i class="fa-solid fa-building-columns"></i>
+                Bank Transfer
+            </button>
+
+            <button>
+                <i class="fa-solid fa-file-invoice-dollar"></i>
+                Pay Bills
+            </button>
+
+        </section>
+
+        <!-- Recent Transactions -->
+
+        <section class="transactions">
+
+            <div class="table-header">
+
+                <h2>
+                    Recent Transactions
+                </h2>
+
+                <button>
+                    View All
+                </button>
+
+            </div>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Name</th>
+
+                        <th>Date</th>
+
+                        <th>Category</th>
+
+                        <th>Status</th>
+
+                        <th>Amount</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="transactionTable">
+
+                    <!-- JS Will Generate Fake Data -->
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+</div>
+
+<!-- Chart.js -->
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<!-- JavaScript -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
